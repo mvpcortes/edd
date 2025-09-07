@@ -1,0 +1,35 @@
+<html>
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Era dos Deuses (EDD) - Página Inicial</title>
+        <link rel="stylesheet" href="./css/pico.min.css">
+        <style>
+            html{
+                height: 100%;
+                }
+            body{
+                background-image: url(./games/default/Panorama/ceu.png);
+                background-repeat: repeat;
+                min-height: 100%;
+            }
+            main{
+                text-shadow: 1px 1px 0 black, -1px -1px 0 black, 1px -1px 0 black, -1px 1px 0 black;
+            }
+        </style>
+    </head>
+    <body>
+        <div class="content">
+
+        </div>
+    <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+    <script>
+    fetch("/README.md")      // The path to the raw Markdown file
+        .then(response => response.blob())  // Unwrap to a blob...
+        .then(blob => blob.text())          // ...then to raw text...
+        .then(markdown => {                 // ...then pass the raw text into marked.parse
+        document.querySelector(".content").innerHTML = marked.parse(markdown);
+        });
+    </script>
+</body>
+</html>
