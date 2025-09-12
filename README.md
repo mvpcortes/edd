@@ -7,7 +7,7 @@ Era dos Deuses foi um jogo de RPG Maker 2k feito em 2004. Esta versão foi custi
 ## Como Jogar?
 
 ### Direto do repositório
-Acesse o site [https://github.com/mvpcortes/edd](https://github.com/mvpcortes/edd) e clique em jogar EDD.
+Acesse o site [https://mvpcortes.github.io/edd/edd.html](https://mvpcortes.github.io/edd/edd.html) e clique em jogar EDD.
 
 ### Localmente
 
